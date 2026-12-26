@@ -1,0 +1,3 @@
+strategy,total_questions,relevant_results,accuracy
+Fixed-Size,10,5,50.00%
+Heading-Based,10,5,50.00%
