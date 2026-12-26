@@ -1,0 +1,10 @@
+{
+  "Fixed-Size Chunking": {
+    "Total Chunks": 531,
+    "Average Chunk Size (characters)": 910.54
+  },
+  "Heading-Based Chunking": {
+    "Total Chunks": 779,
+    "Average Chunk Size (characters)": 487.82
+  }
+}
