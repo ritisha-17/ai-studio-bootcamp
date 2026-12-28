@@ -1,0 +1,242 @@
+[
+    {
+        "query": "What is the main purpose of the employee handbook?",
+        "dense_top5": [
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#2",
+            "manual2.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual2.pdf.pdf#2"
+        ],
+        "hybrid_top5": [
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#2",
+            "manual3.pdf.pdf#5"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#0",
+            "manual2.pdf.pdf#4"
+        ]
+    },
+    {
+        "query": "What are the key policies mentioned in the manual?",
+        "dense_top5": [
+            "manual2.pdf.pdf#1",
+            "manual1.pdf.pdf#1",
+            "manual2.pdf.pdf#5",
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#4"
+        ],
+        "hybrid_top5": [
+            "manual1.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual2.pdf.pdf#3",
+            "manual2.pdf.pdf#1"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#0",
+            "manual2.pdf.pdf#3",
+            "manual2.pdf.pdf#0",
+            "manual3.pdf.pdf#3"
+        ]
+    },
+    {
+        "query": "What are the employee responsibilities?",
+        "dense_top5": [
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#15"
+        ],
+        "hybrid_top5": [
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#3",
+            "manual1.pdf.pdf#1"
+        ],
+        "hybrid_rerank_top5": [
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#2",
+            "manual3.pdf.pdf#3",
+            "manual1.pdf.pdf#1"
+        ]
+    },
+    {
+        "query": "What procedures should be followed?",
+        "dense_top5": [
+            "manual3.pdf.pdf#7",
+            "manual2.pdf.pdf#7",
+            "manual3.pdf.pdf#3",
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#5"
+        ],
+        "hybrid_top5": [
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#2",
+            "manual2.pdf.pdf#3",
+            "manual3.pdf.pdf#3"
+        ],
+        "hybrid_rerank_top5": [
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#3",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#2",
+            "manual2.pdf.pdf#2"
+        ]
+    },
+    {
+        "query": "Where can employees find additional information?",
+        "dense_top5": [
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#3"
+        ],
+        "hybrid_top5": [
+            "manual3.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#3",
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#5"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#5",
+            "manual3.pdf.pdf#6",
+            "manual3.pdf.pdf#3",
+            "manual3.pdf.pdf#1"
+        ]
+    },
+    {
+        "query": "What are the requirements for policy approval?",
+        "dense_top5": [
+            "manual1.pdf.pdf#0",
+            "manual2.pdf.pdf#5",
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#4",
+            "manual2.pdf.pdf#1"
+        ],
+        "hybrid_top5": [
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual2.pdf.pdf#5",
+            "manual2.pdf.pdf#1"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#0",
+            "manual2.pdf.pdf#5",
+            "manual2.pdf.pdf#9",
+            "manual1.pdf.pdf#1"
+        ]
+    },
+    {
+        "query": "How often should the employee handbook be reviewed?",
+        "dense_top5": [
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual2.pdf.pdf#1"
+        ],
+        "hybrid_top5": [
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#3",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#2"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual1.pdf.pdf#3"
+        ]
+    },
+    {
+        "query": "What information should be included in the employee handbook?",
+        "dense_top5": [
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#0",
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#5"
+        ],
+        "hybrid_top5": [
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#5",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#1"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#3"
+        ]
+    },
+    {
+        "query": "How are employees informed about policy changes?",
+        "dense_top5": [
+            "manual3.pdf.pdf#2",
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#3",
+            "manual3.pdf.pdf#1"
+        ],
+        "hybrid_top5": [
+            "manual1.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual3.pdf.pdf#2",
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#0"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#2",
+            "manual3.pdf.pdf#0",
+            "manual3.pdf.pdf#3"
+        ]
+    },
+    {
+        "query": "Who is responsible for approving the employee handbook?",
+        "dense_top5": [
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#2",
+            "manual3.pdf.pdf#1"
+        ],
+        "hybrid_top5": [
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#0",
+            "manual3.pdf.pdf#5",
+            "manual3.pdf.pdf#2"
+        ],
+        "hybrid_rerank_top5": [
+            "manual1.pdf.pdf#2",
+            "manual1.pdf.pdf#0",
+            "manual1.pdf.pdf#1",
+            "manual1.pdf.pdf#3",
+            "manual3.pdf.pdf#2"
+        ]
+    }
+]
