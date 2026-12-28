@@ -1,0 +1,6 @@
+# Day 11 Evaluation & Observability Dependencies
+# (Reuses Day 8-10 packages already installed in day8/.venv)
+ragas>=0.4.0
+langfuse>=5.0.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
