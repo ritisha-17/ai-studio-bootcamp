@@ -1,0 +1,228 @@
+{
+  "invoice_id": "INV-014",
+  "extracted_fields": {
+    "invoice_number": "VDS/2026/630",
+    "invoice_date": "2026-11-02",
+    "supplier_name": "Vindhya Security Services Pvt. Ltd.",
+    "supplier_gstin": "29AAACV4102B1ZW",
+    "supplier_state": "Karnataka",
+    "supplier_state_code": "29",
+    "customer_name": "Surat Textile Exports Ltd.",
+    "customer_gstin": "24AABCS8203C1ZW",
+    "place_of_supply": "Gujarat",
+    "place_of_supply_code": "24",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "IPDomeCamera 4MPPoE",
+        "hsn_sac": "8525",
+        "quantity": 6.0,
+        "unit_price": 5500.0,
+        "taxable_value": 33000.0,
+        "gst_rate": 18.0,
+        "cgst": 0.0,
+        "sgst": 0.0,
+        "igst": 5940.0,
+        "line_total": 38940.0
+      },
+      {
+        "description": "8-Channel NVRRecorder Unit",
+        "hsn_sac": "8521",
+        "quantity": 1.0,
+        "unit_price": 14000.0,
+        "taxable_value": 14000.0,
+        "gst_rate": 18.0,
+        "cgst": 0.0,
+        "sgst": 0.0,
+        "igst": 2520.0,
+        "line_total": 16520.0
+      }
+    ],
+    "taxable_value": 47000.0,
+    "gst_rate": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 8460.0,
+    "round_off": 0.0,
+    "grand_total": 55460.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.9821,
+    "invoice_date": 0.9853,
+    "supplier_name": 0.9498,
+    "customer_name": 0.9358,
+    "supplier_gstin": 0.9807,
+    "customer_gstin": 0.9847,
+    "place_of_supply": 0.9933,
+    "line_items": 0.9939,
+    "taxable_value": 0.9991,
+    "gst_rate": 0.9998,
+    "cgst": 0.9985,
+    "sgst": 0.9984,
+    "igst": 0.9984,
+    "grand_total": 0.996
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-014.pdf",
+    "file_type": "pdf",
+    "extraction_method": "ocr_scanned_pdf (rapidocr-onnxruntime)",
+    "ocr_engine": "rapidocr-onnxruntime",
+    "fallback_used": true,
+    "pages_processed": 1,
+    "ocr_line_count": 64,
+    "mean_ocr_confidence": 0.9867,
+    "processing_time_ms": 8346.4,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | InvoiceNo:VDS/2026/630\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date:2026-11-02\nSUPPLIERDETAILS | BILLTO (CUSTOMER)\nVindhya Security Services Pvt. Ltd. | Surat Textile Exports Ltd.\n15Indiranagar,Bengaluru,Karnataka560038 | 29 Ring Road,Surat,Gujarat 395002\nSupplierGSTIN:29AAACV4102B1ZW | CustomerGSTIN:24AABCS8203C1ZW\nState:Karnataka (29) | Place of Supply: Gujarat (24)\nDescription | HSN | Qty | UnitPrice | Taxable | GST% | CGST | SGST | IGST | Line Total\nIPDomeCamera 4MPPoE | 8525 | 6 | 5500.00 | 33000.00 | 18% | 0.00 | 0.00 | 5940.00 | 38940.00\n8-Channel NVRRecorder Unit | 8521 | 1 | 14000.00 | 14000.00 | 18% | 0.00 | 0.00 | 2520.00 | 16520.00\nTerms&PaymentDetails | Taxable Value: | Rs.47000.00\nCurrency: INR | GST Rate: | 18%\nPaymentTerms:Net30DaysfromInvoiceDate\nTaxPayableonReverseCharge:No | CGST: | Rs.0.00\nBank:Sample National Bank(SyntheticDemo Account) | SGST: | Rs.0.00\nIGST: | Rs.8460.00\nRound Off: | Rs.0.00\nGrand Total: | Rs.55460.00\nDoc ID: INV-014",
+  "validation": {
+    "invoice_id": "INV-014",
+    "is_valid": true,
+    "transaction_type": "inter-state",
+    "checks_run": 24,
+    "checks_passed": 24,
+    "errors": [],
+    "warnings": [],
+    "failed_fields": []
+  },
+  "confidence": {
+    "invoice_id": "INV-014",
+    "overall_confidence": 0.9911,
+    "reliability_tier": "high",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.9821,
+        "validation_penalty": 0.0,
+        "confidence": 0.9821,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.9853,
+        "validation_penalty": 0.0,
+        "confidence": 0.9853,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.9498,
+        "validation_penalty": 0.0,
+        "confidence": 0.9498,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.9807,
+        "validation_penalty": 0.0,
+        "confidence": 0.9807,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.9358,
+        "validation_penalty": 0.0,
+        "confidence": 0.9358,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.9933,
+        "validation_penalty": 0.0,
+        "confidence": 0.9933,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.9939,
+        "validation_penalty": 0.0,
+        "confidence": 0.9939,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.9991,
+        "validation_penalty": 0.0,
+        "confidence": 0.9991,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.9998,
+        "validation_penalty": 0.0,
+        "confidence": 0.9998,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.9985,
+        "validation_penalty": 0.0,
+        "confidence": 0.9985,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.9984,
+        "validation_penalty": 0.0,
+        "confidence": 0.9984,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.9984,
+        "validation_penalty": 0.0,
+        "confidence": 0.9984,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.996,
+        "validation_penalty": 0.0,
+        "confidence": 0.996,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 0,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.9863,
+      "completeness_score": 1.0,
+      "validation_score": 1.0,
+      "raw_overall_before_cap": 0.9911,
+      "final_overall_confidence": 0.9911
+    }
+  }
+}

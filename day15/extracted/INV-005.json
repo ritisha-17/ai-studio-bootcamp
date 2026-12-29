@@ -1,0 +1,228 @@
+{
+  "invoice_id": "INV-005",
+  "extracted_fields": {
+    "invoice_number": "NLA/2026/205",
+    "invoice_date": "2026-10-12",
+    "supplier_name": "Nandi Lab Apparatus Pvt. Ltd.",
+    "supplier_gstin": "29AAACN6210J1ZI",
+    "supplier_state": "Karnataka",
+    "supplier_state_code": "29",
+    "customer_name": "Mysuru Science Foundation",
+    "customer_gstin": "29AABTM1194K1Z8",
+    "place_of_supply": "Karnataka",
+    "place_of_supply_code": "29",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Borosilicate Beaker Set (500 ml)",
+        "hsn_sac": "7017",
+        "quantity": 10.0,
+        "unit_price": 850.0,
+        "taxable_value": 8500.0,
+        "gst_rate": 12.0,
+        "cgst": 510.0,
+        "sgst": 510.0,
+        "igst": 0.0,
+        "line_total": 9520.0
+      },
+      {
+        "description": "Digital Analytical Balance 0.01g",
+        "hsn_sac": "9016",
+        "quantity": 2.0,
+        "unit_price": 14500.0,
+        "taxable_value": 29000.0,
+        "gst_rate": 18.0,
+        "cgst": 2610.0,
+        "sgst": 2610.0,
+        "igst": 0.0,
+        "line_total": 34220.0
+      }
+    ],
+    "taxable_value": 37500.0,
+    "gst_rate": 18.0,
+    "cgst": 3120.0,
+    "sgst": 3120.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 43740.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "supplier_name": 0.97,
+    "customer_name": 0.97,
+    "supplier_gstin": 0.97,
+    "customer_gstin": 0.97,
+    "place_of_supply": 0.97,
+    "line_items": 0.97,
+    "taxable_value": 0.97,
+    "gst_rate": 0.97,
+    "cgst": 0.97,
+    "sgst": 0.97,
+    "igst": 0.97,
+    "grand_total": 0.97
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-005.pdf",
+    "file_type": "pdf",
+    "extraction_method": "pymupdf_text",
+    "ocr_engine": "pymupdf-text",
+    "fallback_used": false,
+    "pages_processed": 1,
+    "ocr_line_count": 65,
+    "mean_ocr_confidence": 0.97,
+    "processing_time_ms": 6.9,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | Invoice No: NLA/2026/205\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-12\nSUPPLIER DETAILS | BILL TO (CUSTOMER)\nNandi Lab Apparatus Pvt. Ltd. | Mysuru Science Foundation\n7 Peenya Industrial Estate, Bengaluru, Karnataka 560058 | 31 Jayalakshmipuram, Mysuru, Karnataka 570012\nSupplier GSTIN: 29AAACN6210J1ZI | Customer GSTIN: 29AABTM1194K1Z8\nState: Karnataka (29) | Place of Supply: Karnataka (29)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nBorosilicate Beaker Set (500 ml) | 7017 | 10 | 850.00 | 8500.00 | 12% | 510.00 | 510.00 | 0.00 | 9520.00\nDigital Analytical Balance 0.01g | 9016 | 2 | 14500.00 | 29000.00 | 18% | 2610.00 | 2610.00 | 0.00 | 34220.00\nTerms & Payment Details | Taxable Value: | Rs. 37500.00\nCurrency: INR | GST Rate: | 18%\nPayment Terms: Net 30 Days from Invoice Date\nTax Payable on Reverse Charge: No | CGST: | Rs. 3120.00\nBank: Sample National Bank (Synthetic Demo Account) | SGST: | Rs. 3120.00\nIGST: | Rs. 0.00\nRound Off: | Rs. 0.00\nGrand Total: | Rs. 43740.00\nThis is a computer-generated synthetic invoice for Day 15 Document AI testing. | Doc ID: INV-005",
+  "validation": {
+    "invoice_id": "INV-005",
+    "is_valid": true,
+    "transaction_type": "intra-state",
+    "checks_run": 27,
+    "checks_passed": 27,
+    "errors": [],
+    "warnings": [],
+    "failed_fields": []
+  },
+  "confidence": {
+    "invoice_id": "INV-005",
+    "overall_confidence": 0.9805,
+    "reliability_tier": "high",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 0,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.97,
+      "completeness_score": 1.0,
+      "validation_score": 1.0,
+      "raw_overall_before_cap": 0.9805,
+      "final_overall_confidence": 0.9805
+    }
+  }
+}

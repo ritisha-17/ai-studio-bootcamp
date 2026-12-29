@@ -1,0 +1,323 @@
+{
+  "invoice_id": "INV-013",
+  "extracted_fields": {
+    "invoice_number": "RTH/2026/224",
+    "invoice_date": "2026-10-30",
+    "supplier_name": "Rajputana Hardware DepotPvt.Ltd.",
+    "supplier_gstin": "08AABCR1840Z1ZJ",
+    "supplier_state": "Rajasthan",
+    "supplier_state_code": "08",
+    "customer_name": "Pink City Builders LLP",
+    "customer_gstin": "08AAFCP9001A1ZV",
+    "place_of_supply": "Rajasthan",
+    "place_of_supply_code": "08",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "LEDFloodLight100WIP66 9405",
+        "hsn_sac": "10",
+        "quantity": 2400.0,
+        "unit_price": 24000.0,
+        "taxable_value": 18.0,
+        "gst_rate": null,
+        "cgst": 2160.0,
+        "sgst": 2160.0,
+        "igst": 0.0,
+        "line_total": 28320.0
+      },
+      {
+        "description": "HeavyDutySurgeProtectorStrip 8537",
+        "hsn_sac": "5",
+        "quantity": 1200.0,
+        "unit_price": 6000.0,
+        "taxable_value": 18.0,
+        "gst_rate": null,
+        "cgst": 540.0,
+        "sgst": 540.0,
+        "igst": 0.0,
+        "line_total": 7080.0
+      }
+    ],
+    "taxable_value": 30000.0,
+    "gst_rate": 18.0,
+    "cgst": 2700.0,
+    "sgst": 2700.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 35400.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.9788,
+    "invoice_date": 0.9766,
+    "supplier_name": 0.9606,
+    "customer_name": 0.9647,
+    "supplier_gstin": 0.9729,
+    "customer_gstin": 0.975,
+    "place_of_supply": 0.9735,
+    "line_items": 0.9935,
+    "taxable_value": 0.9953,
+    "gst_rate": 0.9559,
+    "cgst": 0.9699,
+    "sgst": 0.9966,
+    "igst": 0.992,
+    "grand_total": 0.9935
+  },
+  "schema_valid": false,
+  "schema_errors": [
+    "line_items.0.gst_rate: Input should be a valid number",
+    "line_items.1.gst_rate: Input should be a valid number"
+  ],
+  "metadata": {
+    "source_file": "INV-013.png",
+    "file_type": "image",
+    "extraction_method": "ocr_image (rapidocr-onnxruntime)",
+    "ocr_engine": "rapidocr-onnxruntime",
+    "fallback_used": true,
+    "pages_processed": 1,
+    "ocr_line_count": 64,
+    "mean_ocr_confidence": 0.9795,
+    "processing_time_ms": 8298.2,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "InvoiceNo:RTH/2026/224\nTAXINVOICE | InvoiceDate:2026-10-30\nSynthetic B2B GST Invoice\uff08For Educational Demo Only)\nSUPPLIERDETAILS | BILLTO(CUSTOMER)\nRajputana Hardware DepotPvt.Ltd. | Pink City Builders LLP\n62MIRoad,Jaipur,Rajasthan302001 | 8MalviyaNagar,Jaipur,Rajasthan302017\nSupplierGSTIN:08AABCR1840Z1ZJ | CustomerGSTIN:08AAFCP9001A1ZV\nState:Rajasthan(08) | Place of Supply:Rajasthan(08)\nDescription | HSN | Qty | Unit Price | TaxableGST% | CGST | SGST | IGST | Line Total\nLEDFloodLight100WIP66 | 9405 | 10 | 2400.00 | 24000.00 | 18% | 2160.00 | 2160.00 | 0.00 | 28320.00\nHeavyDutySurgeProtectorStrip | 8537 | 5 | 1200.00 | 6000.00 | 18% | 540.00 | 540.00 | 0.00 | 7080.00\nTerms&PaymentDetails | TaxableValue: | Rs.30000.00\nCurrency:INR | GSTRate: | 18%\nPaymentTerms:Net30DaysfromInvoiceDate | CGST: | Rs.2700.00\nTaxPayableonReverseCharge:No | Bank:SampleNational Bank(SyntheticDemoAccount) | SGST: | Rs.2700.00\nIGST: | Rs.0.00\nRound Off: | Rs.0.00\nGrand Total: | Rs.35400.00\nDocID:INV-013\nThisisacomputer-generatedsyntheticinvoiceforDay15DocumentAltesting",
+  "validation": {
+    "invoice_id": "INV-013",
+    "is_valid": false,
+    "transaction_type": "intra-state",
+    "checks_run": 27,
+    "checks_passed": 18,
+    "errors": [
+      {
+        "code": "LINE_QTY_PRICE_MISMATCH",
+        "severity": "error",
+        "field": "line_items[0].taxable_value",
+        "message": "Line 1 (Qty 2400.0 \u00d7 Unit Price 24000.00): expected 57600000.00, got 18.00 (diff -57599982.00).",
+        "expected": 57600000.0,
+        "actual": 18.0,
+        "difference": -57599982.0
+      },
+      {
+        "code": "LINE_CGST_MISMATCH",
+        "severity": "error",
+        "field": "line_items[0].cgst",
+        "message": "Line 1 CGST (9.00%): expected 1.62, got 2160.00 (diff +2158.38).",
+        "expected": 1.62,
+        "actual": 2160.0,
+        "difference": 2158.38
+      },
+      {
+        "code": "LINE_SGST_MISMATCH",
+        "severity": "error",
+        "field": "line_items[0].sgst",
+        "message": "Line 1 SGST (9.00%): expected 1.62, got 2160.00 (diff +2158.38).",
+        "expected": 1.62,
+        "actual": 2160.0,
+        "difference": 2158.38
+      },
+      {
+        "code": "LINE_TOTAL_MISMATCH",
+        "severity": "error",
+        "field": "line_items[0].line_total",
+        "message": "Line 1 Total (Taxable + GST): expected 4338.00, got 28320.00 (diff +23982.00).",
+        "expected": 4338.0,
+        "actual": 28320.0,
+        "difference": 23982.0
+      },
+      {
+        "code": "LINE_QTY_PRICE_MISMATCH",
+        "severity": "error",
+        "field": "line_items[1].taxable_value",
+        "message": "Line 2 (Qty 1200.0 \u00d7 Unit Price 6000.00): expected 7200000.00, got 18.00 (diff -7199982.00).",
+        "expected": 7200000.0,
+        "actual": 18.0,
+        "difference": -7199982.0
+      },
+      {
+        "code": "LINE_CGST_MISMATCH",
+        "severity": "error",
+        "field": "line_items[1].cgst",
+        "message": "Line 2 CGST (9.00%): expected 1.62, got 540.00 (diff +538.38).",
+        "expected": 1.62,
+        "actual": 540.0,
+        "difference": 538.38
+      },
+      {
+        "code": "LINE_SGST_MISMATCH",
+        "severity": "error",
+        "field": "line_items[1].sgst",
+        "message": "Line 2 SGST (9.00%): expected 1.62, got 540.00 (diff +538.38).",
+        "expected": 1.62,
+        "actual": 540.0,
+        "difference": 538.38
+      },
+      {
+        "code": "LINE_TOTAL_MISMATCH",
+        "severity": "error",
+        "field": "line_items[1].line_total",
+        "message": "Line 2 Total (Taxable + GST): expected 1098.00, got 7080.00 (diff +5982.00).",
+        "expected": 1098.0,
+        "actual": 7080.0,
+        "difference": 5982.0
+      },
+      {
+        "code": "TAXABLE_SUM_MISMATCH",
+        "severity": "error",
+        "field": "taxable_value",
+        "message": "Sum of line items vs Invoice Taxable Value: expected 36.00, got 30000.00 (diff +29964.00).",
+        "expected": 36.0,
+        "actual": 30000.0,
+        "difference": 29964.0
+      }
+    ],
+    "warnings": [],
+    "failed_fields": [
+      "line_items[0].cgst",
+      "line_items[0].line_total",
+      "line_items[0].sgst",
+      "line_items[0].taxable_value",
+      "line_items[1].cgst",
+      "line_items[1].line_total",
+      "line_items[1].sgst",
+      "line_items[1].taxable_value",
+      "taxable_value"
+    ]
+  },
+  "confidence": {
+    "invoice_id": "INV-013",
+    "overall_confidence": 0.7047,
+    "reliability_tier": "medium",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.9788,
+        "validation_penalty": 0.0,
+        "confidence": 0.9788,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.9766,
+        "validation_penalty": 0.0,
+        "confidence": 0.9766,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.9606,
+        "validation_penalty": 0.0,
+        "confidence": 0.9606,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.9729,
+        "validation_penalty": 0.0,
+        "confidence": 0.9729,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.9647,
+        "validation_penalty": 0.0,
+        "confidence": 0.9647,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.9735,
+        "validation_penalty": 0.0,
+        "confidence": 0.9735,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.9935,
+        "validation_penalty": 0.85,
+        "confidence": 0.149,
+        "status": "low",
+        "notes": "8 validation error(s): LINE_QTY_PRICE_MISMATCH, LINE_CGST_MISMATCH, LINE_SGST_MISMATCH, LINE_TOTAL_MISMATCH, LINE_QTY_PRICE_MISMATCH, LINE_CGST_MISMATCH, LINE_SGST_MISMATCH, LINE_TOTAL_MISMATCH"
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.9953,
+        "validation_penalty": 0.5,
+        "confidence": 0.4976,
+        "status": "low",
+        "notes": "1 validation error(s): TAXABLE_SUM_MISMATCH"
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.9559,
+        "validation_penalty": 0.0,
+        "confidence": 0.9559,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.9699,
+        "validation_penalty": 0.0,
+        "confidence": 0.9699,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.9966,
+        "validation_penalty": 0.0,
+        "confidence": 0.9966,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.992,
+        "validation_penalty": 0.0,
+        "confidence": 0.992,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.9935,
+        "validation_penalty": 0.0,
+        "confidence": 0.9935,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 9,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.8533,
+      "completeness_score": 1.0,
+      "validation_score": 0.0,
+      "raw_overall_before_cap": 0.7047,
+      "final_overall_confidence": 0.7047
+    }
+  }
+}

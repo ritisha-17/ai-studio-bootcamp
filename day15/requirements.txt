@@ -1,0 +1,23 @@
+# Day 15 – Document AI for Invoices and Tenders Dependencies
+# Core schema, validation, and CLI
+pydantic>=2.9.0
+python-dotenv>=1.0.0
+
+# PDF parsing & rasterization (matches Day 8 PyMuPDF usage)
+pymupdf>=1.24.0
+pillow>=10.0.0
+
+# Local OCR backends
+# RapidOCR runs fully locally via ONNX Runtime with no external binary install required.
+rapidocr-onnxruntime>=1.3.0
+# Optional Tesseract OCR wrapper (requires Tesseract binary installed separately on Windows).
+pytesseract>=0.3.10
+
+# Synthetic PDF invoice generation
+reportlab>=4.0.0
+
+# Testing
+pytest>=8.0.0
+
+# Optional: Vision LLM comparison backend (only needed if using --backend vision_llm)
+# openai>=1.50.0

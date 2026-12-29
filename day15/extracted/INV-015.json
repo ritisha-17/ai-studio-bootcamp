@@ -1,0 +1,230 @@
+{
+  "invoice_id": "INV-015",
+  "extracted_fields": {
+    "invoice_number": "TGD/2026/901",
+    "invoice_date": "2026-11-04",
+    "supplier_name": "Tapi GreenEnergySolutions",
+    "supplier_gstin": "27INVALID1234X",
+    "supplier_state": "Maharashtra",
+    "supplier_state_code": "27",
+    "customer_name": "WesternSolarCampusTrust",
+    "customer_gstin": "27AAATW7714D1ZG",
+    "place_of_supply": "Maharashtra",
+    "place_of_supply_code": "27",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Solar InverterMaintenanceKit",
+        "hsn_sac": "8504",
+        "quantity": 2.0,
+        "unit_price": 8500.0,
+        "taxable_value": 17000.0,
+        "gst_rate": 18.0,
+        "cgst": 1530.0,
+        "sgst": 1530.0,
+        "igst": 0.0,
+        "line_total": 20060.0
+      }
+    ],
+    "taxable_value": 17000.0,
+    "gst_rate": 18.0,
+    "cgst": 1530.0,
+    "sgst": 1530.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 20060.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.973,
+    "invoice_date": 0.9816,
+    "supplier_name": 0.9807,
+    "customer_name": 0.9934,
+    "supplier_gstin": 0.973,
+    "customer_gstin": 0.9706,
+    "place_of_supply": 0.9586,
+    "line_items": 0.9889,
+    "taxable_value": 0.9868,
+    "gst_rate": 0.9555,
+    "cgst": 0.9928,
+    "sgst": 0.9906,
+    "igst": 0.9894,
+    "grand_total": 0.9917
+  },
+  "schema_valid": false,
+  "schema_errors": [
+    "supplier_gstin: Value error, Invalid supplier GSTIN format '27INVALID1234X'. Expected 15-char GSTIN with valid state code."
+  ],
+  "metadata": {
+    "source_file": "INV-015.jpg",
+    "file_type": "image",
+    "extraction_method": "ocr_image (rapidocr-onnxruntime)",
+    "ocr_engine": "rapidocr-onnxruntime",
+    "fallback_used": true,
+    "pages_processed": 1,
+    "ocr_line_count": 55,
+    "mean_ocr_confidence": 0.9786,
+    "processing_time_ms": 9438.7,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | Invoice No:TGD/2026/901\nSyntheticB2B GST Invoice(ForEducational DemoOnly) | InvoiceDate:2026-11-04\nSUPPLIERDETAILS | BILLTO(CUSTOMER)\nTapi GreenEnergySolutions | WesternSolarCampusTrust\n40FCRoad,Pune,Maharashtra411004 | 9Shivajinagar,Pune,Maharashtra411005\nSupplierGSTIN:27INVALID1234X | CustomerGSTIN:27AAATW7714D1ZG\nState:Maharashtra(27) | Place of Supply:Maharashtra(27)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nSolar InverterMaintenanceKit | 8504 | 2 | 8500.00 | 17000.00 | 18% | 1530.00 | 1530.00 | 0.00 | 20060.00\nTerms&PaymentDetails | TaxableValue: | Rs.17000.00\nCurrency:INR | GST Rate: | 18%\nPaymentTerms:Net30DaysfromInvoiceDate\nTaxPayable onReverseCharge:No | CGST: | Rs.1530.00\nBank:SampleNational Bank(SyntheticDemoAccount) | SGST: | Rs.1530.00\nIGST: | Rs.0.00\nRound Off: | Rs.0.00\nGrand Total: | Rs.20060.00\nThisisa computer-generatedsyntheticinvoice forDay15DocumentAltesting. | DocID:INV-015",
+  "validation": {
+    "invoice_id": "INV-015",
+    "is_valid": false,
+    "transaction_type": "intra-state",
+    "checks_run": 22,
+    "checks_passed": 21,
+    "errors": [
+      {
+        "code": "INVALID_GSTIN_FORMAT",
+        "severity": "error",
+        "field": "supplier_gstin",
+        "message": "Supplier GSTIN '27INVALID1234X' does not match valid 15-character GSTIN format/state code.",
+        "expected": null,
+        "actual": "27INVALID1234X",
+        "difference": null
+      }
+    ],
+    "warnings": [],
+    "failed_fields": [
+      "supplier_gstin"
+    ]
+  },
+  "confidence": {
+    "invoice_id": "INV-015",
+    "overall_confidence": 0.72,
+    "reliability_tier": "medium",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.973,
+        "validation_penalty": 0.0,
+        "confidence": 0.973,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.9816,
+        "validation_penalty": 0.0,
+        "confidence": 0.9816,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.9807,
+        "validation_penalty": 0.0,
+        "confidence": 0.9807,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.973,
+        "validation_penalty": 0.5,
+        "confidence": 0.4865,
+        "status": "low",
+        "notes": "1 validation error(s): INVALID_GSTIN_FORMAT"
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.9934,
+        "validation_penalty": 0.0,
+        "confidence": 0.9934,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.9586,
+        "validation_penalty": 0.0,
+        "confidence": 0.9586,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.9889,
+        "validation_penalty": 0.0,
+        "confidence": 0.9889,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.9868,
+        "validation_penalty": 0.0,
+        "confidence": 0.9868,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.9555,
+        "validation_penalty": 0.0,
+        "confidence": 0.9555,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.9928,
+        "validation_penalty": 0.0,
+        "confidence": 0.9928,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.9906,
+        "validation_penalty": 0.0,
+        "confidence": 0.9906,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.9894,
+        "validation_penalty": 0.0,
+        "confidence": 0.9894,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.9917,
+        "validation_penalty": 0.0,
+        "confidence": 0.9917,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 1,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": "validation_error_cap_0.72",
+    "scoring_breakdown": {
+      "weighted_field_score": 0.9325,
+      "completeness_score": 1.0,
+      "validation_score": 0.8745,
+      "raw_overall_before_cap": 0.931,
+      "final_overall_confidence": 0.72
+    }
+  }
+}

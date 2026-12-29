@@ -1,0 +1,297 @@
+{
+  "$defs": {
+    "LineItem": {
+      "description": "Structured line item belonging to a GST invoice.",
+      "properties": {
+        "description": {
+          "description": "Item or service description.",
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "hsn_sac": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "HSN or SAC tariff code.",
+          "title": "Hsn Sac"
+        },
+        "quantity": {
+          "description": "Quantity billed (must be > 0).",
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "number"
+        },
+        "unit_price": {
+          "description": "Price per unit before GST (INR).",
+          "minimum": 0,
+          "title": "Unit Price",
+          "type": "number"
+        },
+        "taxable_value": {
+          "description": "Line taxable amount (Qty \u00d7 Unit Price).",
+          "minimum": 0,
+          "title": "Taxable Value",
+          "type": "number"
+        },
+        "gst_rate": {
+          "description": "Applicable GST percentage (e.g. 5, 12, 18, 28).",
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Gst Rate",
+          "type": "number"
+        },
+        "cgst": {
+          "default": 0.0,
+          "description": "Central GST amount for intra-state supply.",
+          "minimum": 0,
+          "title": "Cgst",
+          "type": "number"
+        },
+        "sgst": {
+          "default": 0.0,
+          "description": "State GST amount for intra-state supply.",
+          "minimum": 0,
+          "title": "Sgst",
+          "type": "number"
+        },
+        "igst": {
+          "default": 0.0,
+          "description": "Integrated GST amount for inter-state supply.",
+          "minimum": 0,
+          "title": "Igst",
+          "type": "number"
+        },
+        "line_total": {
+          "description": "Total line value including applicable GST.",
+          "minimum": 0,
+          "title": "Line Total",
+          "type": "number"
+        }
+      },
+      "required": [
+        "description",
+        "quantity",
+        "unit_price",
+        "taxable_value",
+        "gst_rate",
+        "line_total"
+      ],
+      "title": "LineItem",
+      "type": "object"
+    }
+  },
+  "description": "Strict structured schema for an extracted Indian GST tax invoice.",
+  "examples": [
+    {
+      "cgst": 720.0,
+      "currency": "INR",
+      "customer_name": "Deccan Tech Park LLP",
+      "grand_total": 13440.0,
+      "gst_rate": 12.0,
+      "igst": 0.0,
+      "invoice_date": "2026-10-12",
+      "invoice_number": "INV-2026-001",
+      "line_items": [
+        {
+          "cgst": 720.0,
+          "description": "A4 Copier Paper (75 GSM, 5 Reams)",
+          "gst_rate": 12.0,
+          "hsn_sac": "4802",
+          "igst": 0.0,
+          "line_total": 13440.0,
+          "quantity": 10,
+          "sgst": 720.0,
+          "taxable_value": 12000.0,
+          "unit_price": 1200.0
+        }
+      ],
+      "place_of_supply": "Karnataka",
+      "place_of_supply_code": "29",
+      "round_off": 0.0,
+      "sgst": 720.0,
+      "supplier_gstin": "29AAACK1024A1Z5",
+      "supplier_name": "Kaveri Office Supplies Pvt. Ltd.",
+      "taxable_value": 12000.0
+    }
+  ],
+  "properties": {
+    "invoice_number": {
+      "description": "Unique invoice identifier.",
+      "maxLength": 64,
+      "minLength": 1,
+      "title": "Invoice Number",
+      "type": "string"
+    },
+    "invoice_date": {
+      "description": "Invoice issue date in ISO YYYY-MM-DD format.",
+      "format": "date",
+      "title": "Invoice Date",
+      "type": "string"
+    },
+    "supplier_name": {
+      "description": "Legal name of the supplier/vendor.",
+      "minLength": 1,
+      "title": "Supplier Name",
+      "type": "string"
+    },
+    "supplier_gstin": {
+      "description": "15-character supplier Indian GSTIN.",
+      "title": "Supplier Gstin",
+      "type": "string"
+    },
+    "supplier_state": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Supplier state derived from GSTIN.",
+      "title": "Supplier State"
+    },
+    "supplier_state_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "2-digit GST state code of supplier.",
+      "title": "Supplier State Code"
+    },
+    "customer_name": {
+      "description": "Legal name of the billed customer.",
+      "minLength": 1,
+      "title": "Customer Name",
+      "type": "string"
+    },
+    "customer_gstin": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Optional 15-character customer GSTIN.",
+      "title": "Customer Gstin"
+    },
+    "place_of_supply": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Destination state/UT for GST.",
+      "title": "Place Of Supply"
+    },
+    "place_of_supply_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "2-digit GST state code of supply.",
+      "title": "Place Of Supply Code"
+    },
+    "currency": {
+      "default": "INR",
+      "description": "ISO 4217 currency code.",
+      "maxLength": 3,
+      "minLength": 3,
+      "title": "Currency",
+      "type": "string"
+    },
+    "line_items": {
+      "description": "Billed invoice line items.",
+      "items": {
+        "$ref": "#/$defs/LineItem"
+      },
+      "minItems": 1,
+      "title": "Line Items",
+      "type": "array"
+    },
+    "taxable_value": {
+      "description": "Total taxable value before GST.",
+      "minimum": 0,
+      "title": "Taxable Value",
+      "type": "number"
+    },
+    "gst_rate": {
+      "description": "Headline GST rate (%) or dominant rate for multi-slab invoices.",
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Gst Rate",
+      "type": "number"
+    },
+    "cgst": {
+      "default": 0.0,
+      "description": "Total CGST charged.",
+      "minimum": 0,
+      "title": "Cgst",
+      "type": "number"
+    },
+    "sgst": {
+      "default": 0.0,
+      "description": "Total SGST charged.",
+      "minimum": 0,
+      "title": "Sgst",
+      "type": "number"
+    },
+    "igst": {
+      "default": 0.0,
+      "description": "Total IGST charged.",
+      "minimum": 0,
+      "title": "Igst",
+      "type": "number"
+    },
+    "round_off": {
+      "default": 0.0,
+      "description": "Explicit rounding adjustment on invoice footer.",
+      "title": "Round Off",
+      "type": "number"
+    },
+    "grand_total": {
+      "description": "Final payable amount including GST and round-off.",
+      "minimum": 0,
+      "title": "Grand Total",
+      "type": "number"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "customer_name",
+    "line_items",
+    "taxable_value",
+    "gst_rate",
+    "grand_total"
+  ],
+  "title": "Invoice",
+  "type": "object"
+}
