@@ -1,0 +1,228 @@
+{
+  "invoice_id": "INV-007",
+  "extracted_fields": {
+    "invoice_number": "SPT/2026/089",
+    "invoice_date": "2026-10-18",
+    "supplier_name": "Sabarmati Packaging Tech LLP",
+    "supplier_gstin": "24AAFCS5021N1ZB",
+    "supplier_state": "Gujarat",
+    "supplier_state_code": "24",
+    "customer_name": "Capital Retail Mart Pvt. Ltd.",
+    "customer_gstin": "07AAACC9104P1ZG",
+    "place_of_supply": "Delhi",
+    "place_of_supply_code": "07",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Corrugated Shipping Boxes (5-Ply)",
+        "hsn_sac": "4819",
+        "quantity": 250.0,
+        "unit_price": 64.0,
+        "taxable_value": 16000.0,
+        "gst_rate": 12.0,
+        "cgst": 0.0,
+        "sgst": 0.0,
+        "igst": 1920.0,
+        "line_total": 17920.0
+      },
+      {
+        "description": "Kraft Tape Rolls (48mm x 65m)",
+        "hsn_sac": "4811",
+        "quantity": 60.0,
+        "unit_price": 95.0,
+        "taxable_value": 5700.0,
+        "gst_rate": 12.0,
+        "cgst": 0.0,
+        "sgst": 0.0,
+        "igst": 684.0,
+        "line_total": 6384.0
+      }
+    ],
+    "taxable_value": 21700.0,
+    "gst_rate": 12.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2604.0,
+    "round_off": 0.0,
+    "grand_total": 24304.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "supplier_name": 0.97,
+    "customer_name": 0.97,
+    "supplier_gstin": 0.97,
+    "customer_gstin": 0.97,
+    "place_of_supply": 0.97,
+    "line_items": 0.97,
+    "taxable_value": 0.97,
+    "gst_rate": 0.97,
+    "cgst": 0.97,
+    "sgst": 0.97,
+    "igst": 0.97,
+    "grand_total": 0.97
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-007.pdf",
+    "file_type": "pdf",
+    "extraction_method": "pymupdf_text",
+    "ocr_engine": "pymupdf-text",
+    "fallback_used": false,
+    "pages_processed": 1,
+    "ocr_line_count": 65,
+    "mean_ocr_confidence": 0.97,
+    "processing_time_ms": 4.2,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | Invoice No: SPT/2026/089\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-18\nSUPPLIER DETAILS | BILL TO (CUSTOMER)\nSabarmati Packaging Tech LLP | Capital Retail Mart Pvt. Ltd.\n19 GIDC Vatva, Ahmedabad, Gujarat 382445 | 72 Nehru Place, New Delhi 110019\nSupplier GSTIN: 24AAFCS5021N1ZB | Customer GSTIN: 07AAACC9104P1ZG\nState: Gujarat (24) | Place of Supply: Delhi (07)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nCorrugated Shipping Boxes (5-Ply) | 4819 | 250 | 64.00 | 16000.00 | 12% | 0.00 | 0.00 | 1920.00 | 17920.00\nKraft Tape Rolls (48mm x 65m) | 4811 | 60 | 95.00 | 5700.00 | 12% | 0.00 | 0.00 | 684.00 | 6384.00\nTerms & Payment Details | Taxable Value: | Rs. 21700.00\nCurrency: INR | GST Rate: | 12%\nPayment Terms: Net 30 Days from Invoice Date\nTax Payable on Reverse Charge: No | CGST: | Rs. 0.00\nBank: Sample National Bank (Synthetic Demo Account) | SGST: | Rs. 0.00\nIGST: | Rs. 2604.00\nRound Off: | Rs. 0.00\nGrand Total: | Rs. 24304.00\nThis is a computer-generated synthetic invoice for Day 15 Document AI testing. | Doc ID: INV-007",
+  "validation": {
+    "invoice_id": "INV-007",
+    "is_valid": true,
+    "transaction_type": "inter-state",
+    "checks_run": 24,
+    "checks_passed": 24,
+    "errors": [],
+    "warnings": [],
+    "failed_fields": []
+  },
+  "confidence": {
+    "invoice_id": "INV-007",
+    "overall_confidence": 0.9805,
+    "reliability_tier": "high",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 0,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.97,
+      "completeness_score": 1.0,
+      "validation_score": 1.0,
+      "raw_overall_before_cap": 0.9805,
+      "final_overall_confidence": 0.9805
+    }
+  }
+}

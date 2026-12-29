@@ -1,0 +1,216 @@
+{
+  "invoice_id": "INV-004",
+  "extracted_fields": {
+    "invoice_number": "YCE/2026/042",
+    "invoice_date": "2026-10-10",
+    "supplier_name": "Yamuna Climate Engineering Pvt. Ltd.",
+    "supplier_gstin": "07AABCY8842G1Z1",
+    "supplier_state": "Delhi",
+    "supplier_state_code": "07",
+    "customer_name": "Indraprastha Learning Institute",
+    "customer_gstin": "07AAABI9033H1ZP",
+    "place_of_supply": "Delhi",
+    "place_of_supply_code": "07",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Commercial Inverter Split AC 2 Ton",
+        "hsn_sac": "8415",
+        "quantity": 3.0,
+        "unit_price": 52000.0,
+        "taxable_value": 156000.0,
+        "gst_rate": 28.0,
+        "cgst": 21840.0,
+        "sgst": 21840.0,
+        "igst": 0.0,
+        "line_total": 199680.0
+      }
+    ],
+    "taxable_value": 156000.0,
+    "gst_rate": 28.0,
+    "cgst": 21840.0,
+    "sgst": 21840.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 199680.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "supplier_name": 0.97,
+    "customer_name": 0.97,
+    "supplier_gstin": 0.97,
+    "customer_gstin": 0.97,
+    "place_of_supply": 0.97,
+    "line_items": 0.97,
+    "taxable_value": 0.97,
+    "gst_rate": 0.97,
+    "cgst": 0.97,
+    "sgst": 0.97,
+    "igst": 0.97,
+    "grand_total": 0.97
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-004.pdf",
+    "file_type": "pdf",
+    "extraction_method": "pymupdf_text",
+    "ocr_engine": "pymupdf-text",
+    "fallback_used": false,
+    "pages_processed": 1,
+    "ocr_line_count": 55,
+    "mean_ocr_confidence": 0.97,
+    "processing_time_ms": 4.8,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | Invoice No: YCE/2026/042\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-10\nSUPPLIER DETAILS | BILL TO (CUSTOMER)\nYamuna Climate Engineering Pvt. Ltd. | Indraprastha Learning Institute\nB-17 Okhla Industrial Area, New Delhi 110020 | 44 Connaught Place, New Delhi 110001\nSupplier GSTIN: 07AABCY8842G1Z1 | Customer GSTIN: 07AAABI9033H1ZP\nState: Delhi (07) | Place of Supply: Delhi (07)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nCommercial Inverter Split AC 2 Ton | 8415 | 3 | 52000.00 | 156000.00 | 28% | 21840.00 | 21840.00 | 0.00 | 199680.00\nTerms & Payment Details | Taxable Value: | Rs. 156000.00\nCurrency: INR | GST Rate: | 28%\nPayment Terms: Net 30 Days from Invoice Date\nTax Payable on Reverse Charge: No | CGST: | Rs. 21840.00\nBank: Sample National Bank (Synthetic Demo Account) | SGST: | Rs. 21840.00\nIGST: | Rs. 0.00\nRound Off: | Rs. 0.00\nGrand Total: | Rs. 199680.00\nThis is a computer-generated synthetic invoice for Day 15 Document AI testing. | Doc ID: INV-004",
+  "validation": {
+    "invoice_id": "INV-004",
+    "is_valid": true,
+    "transaction_type": "intra-state",
+    "checks_run": 23,
+    "checks_passed": 23,
+    "errors": [],
+    "warnings": [],
+    "failed_fields": []
+  },
+  "confidence": {
+    "invoice_id": "INV-004",
+    "overall_confidence": 0.9805,
+    "reliability_tier": "high",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 0,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.97,
+      "completeness_score": 1.0,
+      "validation_score": 1.0,
+      "raw_overall_before_cap": 0.9805,
+      "final_overall_confidence": 0.9805
+    }
+  }
+}

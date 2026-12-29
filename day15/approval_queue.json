@@ -1,0 +1,322 @@
+{
+  "generated_at": "2026-12-29T17:01:00.560941+00:00",
+  "confidence_threshold": 0.8,
+  "summary": {
+    "total_invoices_processed": 15,
+    "flagged_for_human_review": 5,
+    "auto_approved_separate_count": 10,
+    "high_priority_count": 5,
+    "medium_priority_count": 0
+  },
+  "approval_queue": [
+    {
+      "invoice_id": "INV-012",
+      "source_file": "INV-012.png",
+      "extraction_method": "ocr_image (rapidocr-onnxruntime)",
+      "invoice_number": "MBS/2026/071",
+      "supplier_name": "Malabar Stationery Mart",
+      "grand_total": 14448.0,
+      "transaction_type": "intra-state",
+      "overall_confidence": 0.69,
+      "reliability_tier": "low",
+      "validation_passed": false,
+      "validation_error_count": 1,
+      "validation_warning_count": 0,
+      "schema_valid": false,
+      "status": "pending_human_review",
+      "priority": "high",
+      "reasons": [
+        "Missing required field(s): supplier_gstin",
+        "Failed GST/total validation (1 error(s): MISSING_REQUIRED_FIELD)",
+        "Low invoice confidence (0.69 < threshold 0.80)",
+        "Strict Pydantic schema validation failed (1 issue(s))"
+      ],
+      "fields_needing_review": [
+        "supplier_gstin"
+      ],
+      "validation_errors": [
+        {
+          "code": "MISSING_REQUIRED_FIELD",
+          "severity": "error",
+          "field": "supplier_gstin",
+          "message": "Required field 'supplier_gstin' is missing or empty.",
+          "expected": null,
+          "actual": null,
+          "difference": null
+        }
+      ],
+      "validation_warnings": [],
+      "schema_errors": [
+        "supplier_gstin: Input should be a valid string"
+      ]
+    },
+    {
+      "invoice_id": "INV-013",
+      "source_file": "INV-013.png",
+      "extraction_method": "ocr_image (rapidocr-onnxruntime)",
+      "invoice_number": "RTH/2026/224",
+      "supplier_name": "Rajputana Hardware DepotPvt.Ltd.",
+      "grand_total": 35400.0,
+      "transaction_type": "intra-state",
+      "overall_confidence": 0.7047,
+      "reliability_tier": "medium",
+      "validation_passed": false,
+      "validation_error_count": 9,
+      "validation_warning_count": 0,
+      "schema_valid": false,
+      "status": "pending_human_review",
+      "priority": "high",
+      "reasons": [
+        "Failed GST/total validation (9 error(s): LINE_CGST_MISMATCH, LINE_QTY_PRICE_MISMATCH, LINE_SGST_MISMATCH, LINE_TOTAL_MISMATCH, TAXABLE_SUM_MISMATCH)",
+        "Low invoice confidence (0.70 < threshold 0.80)",
+        "Strict Pydantic schema validation failed (2 issue(s))"
+      ],
+      "fields_needing_review": [
+        "line_items",
+        "line_items[0].cgst",
+        "line_items[0].line_total",
+        "line_items[0].sgst",
+        "line_items[0].taxable_value",
+        "line_items[1].cgst",
+        "line_items[1].line_total",
+        "line_items[1].sgst",
+        "line_items[1].taxable_value",
+        "taxable_value"
+      ],
+      "validation_errors": [
+        {
+          "code": "LINE_QTY_PRICE_MISMATCH",
+          "severity": "error",
+          "field": "line_items[0].taxable_value",
+          "message": "Line 1 (Qty 2400.0 \u00d7 Unit Price 24000.00): expected 57600000.00, got 18.00 (diff -57599982.00).",
+          "expected": 57600000.0,
+          "actual": 18.0,
+          "difference": -57599982.0
+        },
+        {
+          "code": "LINE_CGST_MISMATCH",
+          "severity": "error",
+          "field": "line_items[0].cgst",
+          "message": "Line 1 CGST (9.00%): expected 1.62, got 2160.00 (diff +2158.38).",
+          "expected": 1.62,
+          "actual": 2160.0,
+          "difference": 2158.38
+        },
+        {
+          "code": "LINE_SGST_MISMATCH",
+          "severity": "error",
+          "field": "line_items[0].sgst",
+          "message": "Line 1 SGST (9.00%): expected 1.62, got 2160.00 (diff +2158.38).",
+          "expected": 1.62,
+          "actual": 2160.0,
+          "difference": 2158.38
+        },
+        {
+          "code": "LINE_TOTAL_MISMATCH",
+          "severity": "error",
+          "field": "line_items[0].line_total",
+          "message": "Line 1 Total (Taxable + GST): expected 4338.00, got 28320.00 (diff +23982.00).",
+          "expected": 4338.0,
+          "actual": 28320.0,
+          "difference": 23982.0
+        },
+        {
+          "code": "LINE_QTY_PRICE_MISMATCH",
+          "severity": "error",
+          "field": "line_items[1].taxable_value",
+          "message": "Line 2 (Qty 1200.0 \u00d7 Unit Price 6000.00): expected 7200000.00, got 18.00 (diff -7199982.00).",
+          "expected": 7200000.0,
+          "actual": 18.0,
+          "difference": -7199982.0
+        },
+        {
+          "code": "LINE_CGST_MISMATCH",
+          "severity": "error",
+          "field": "line_items[1].cgst",
+          "message": "Line 2 CGST (9.00%): expected 1.62, got 540.00 (diff +538.38).",
+          "expected": 1.62,
+          "actual": 540.0,
+          "difference": 538.38
+        },
+        {
+          "code": "LINE_SGST_MISMATCH",
+          "severity": "error",
+          "field": "line_items[1].sgst",
+          "message": "Line 2 SGST (9.00%): expected 1.62, got 540.00 (diff +538.38).",
+          "expected": 1.62,
+          "actual": 540.0,
+          "difference": 538.38
+        },
+        {
+          "code": "LINE_TOTAL_MISMATCH",
+          "severity": "error",
+          "field": "line_items[1].line_total",
+          "message": "Line 2 Total (Taxable + GST): expected 1098.00, got 7080.00 (diff +5982.00).",
+          "expected": 1098.0,
+          "actual": 7080.0,
+          "difference": 5982.0
+        },
+        {
+          "code": "TAXABLE_SUM_MISMATCH",
+          "severity": "error",
+          "field": "taxable_value",
+          "message": "Sum of line items vs Invoice Taxable Value: expected 36.00, got 30000.00 (diff +29964.00).",
+          "expected": 36.0,
+          "actual": 30000.0,
+          "difference": 29964.0
+        }
+      ],
+      "validation_warnings": [],
+      "schema_errors": [
+        "line_items.0.gst_rate: Input should be a valid number",
+        "line_items.1.gst_rate: Input should be a valid number"
+      ]
+    },
+    {
+      "invoice_id": "INV-010",
+      "source_file": "INV-010.pdf",
+      "extraction_method": "pymupdf_text",
+      "invoice_number": "AVN/2026/402",
+      "supplier_name": "Avadh Networking Solutions Pvt. Ltd.",
+      "grand_total": 49116.0,
+      "transaction_type": "intra-state",
+      "overall_confidence": 0.72,
+      "reliability_tier": "medium",
+      "validation_passed": false,
+      "validation_error_count": 1,
+      "validation_warning_count": 0,
+      "schema_valid": true,
+      "status": "pending_human_review",
+      "priority": "high",
+      "reasons": [
+        "Failed GST/total validation (1 error(s): GRAND_TOTAL_MISMATCH)",
+        "Low invoice confidence (0.72 < threshold 0.80)"
+      ],
+      "fields_needing_review": [
+        "grand_total"
+      ],
+      "validation_errors": [
+        {
+          "code": "GRAND_TOTAL_MISMATCH",
+          "severity": "error",
+          "field": "grand_total",
+          "message": "Taxable Value + GST + Round-Off vs Grand Total: expected 48616.00, got 49116.00 (diff +500.00).",
+          "expected": 48616.0,
+          "actual": 49116.0,
+          "difference": 500.0
+        }
+      ],
+      "validation_warnings": [],
+      "schema_errors": []
+    },
+    {
+      "invoice_id": "INV-011",
+      "source_file": "INV-011.pdf",
+      "extraction_method": "pymupdf_text",
+      "invoice_number": "DPS/2026/518",
+      "supplier_name": "Deccan Precision Engineering LLP",
+      "grand_total": 35400.0,
+      "transaction_type": "inter-state",
+      "overall_confidence": 0.72,
+      "reliability_tier": "medium",
+      "validation_passed": false,
+      "validation_error_count": 4,
+      "validation_warning_count": 0,
+      "schema_valid": true,
+      "status": "pending_human_review",
+      "priority": "high",
+      "reasons": [
+        "Failed GST/total validation (4 error(s): IGST_MISMATCH, LINE_IGST_MISMATCH, LINE_UNEXPECTED_CGST_SGST, WRONG_TAX_TYPE_INTER_STATE)",
+        "Low invoice confidence (0.72 < threshold 0.80)"
+      ],
+      "fields_needing_review": [
+        "cgst",
+        "igst",
+        "line_items",
+        "line_items[0].cgst",
+        "line_items[0].igst",
+        "sgst"
+      ],
+      "validation_errors": [
+        {
+          "code": "LINE_IGST_MISMATCH",
+          "severity": "error",
+          "field": "line_items[0].igst",
+          "message": "Line 1 IGST (18.00%): expected 5400.00, got 0.00 (diff -5400.00).",
+          "expected": 5400.0,
+          "actual": 0.0,
+          "difference": -5400.0
+        },
+        {
+          "code": "LINE_UNEXPECTED_CGST_SGST",
+          "severity": "error",
+          "field": "line_items[0]",
+          "message": "Line 1: inter-state supply should charge IGST, not CGST (2700.00) / SGST (2700.00).",
+          "expected": 0.0,
+          "actual": 5400.0,
+          "difference": 5400.0
+        },
+        {
+          "code": "IGST_MISMATCH",
+          "severity": "error",
+          "field": "igst",
+          "message": "Inter-state IGST (supplier=27, supply=29): expected 5400.00, got 0.00 (diff -5400.00).",
+          "expected": 5400.0,
+          "actual": 0.0,
+          "difference": -5400.0
+        },
+        {
+          "code": "WRONG_TAX_TYPE_INTER_STATE",
+          "severity": "error",
+          "field": "cgst",
+          "message": "Inter-state transaction (27 -> 29) must use IGST, not CGST (2700.00) + SGST (2700.00).",
+          "expected": 0.0,
+          "actual": 5400.0,
+          "difference": 5400.0
+        }
+      ],
+      "validation_warnings": [],
+      "schema_errors": []
+    },
+    {
+      "invoice_id": "INV-015",
+      "source_file": "INV-015.jpg",
+      "extraction_method": "ocr_image (rapidocr-onnxruntime)",
+      "invoice_number": "TGD/2026/901",
+      "supplier_name": "Tapi GreenEnergySolutions",
+      "grand_total": 20060.0,
+      "transaction_type": "intra-state",
+      "overall_confidence": 0.72,
+      "reliability_tier": "medium",
+      "validation_passed": false,
+      "validation_error_count": 1,
+      "validation_warning_count": 0,
+      "schema_valid": false,
+      "status": "pending_human_review",
+      "priority": "high",
+      "reasons": [
+        "Failed GST/total validation (1 error(s): INVALID_GSTIN_FORMAT)",
+        "Low invoice confidence (0.72 < threshold 0.80)",
+        "Strict Pydantic schema validation failed (1 issue(s))"
+      ],
+      "fields_needing_review": [
+        "supplier_gstin"
+      ],
+      "validation_errors": [
+        {
+          "code": "INVALID_GSTIN_FORMAT",
+          "severity": "error",
+          "field": "supplier_gstin",
+          "message": "Supplier GSTIN '27INVALID1234X' does not match valid 15-character GSTIN format/state code.",
+          "expected": null,
+          "actual": "27INVALID1234X",
+          "difference": null
+        }
+      ],
+      "validation_warnings": [],
+      "schema_errors": [
+        "supplier_gstin: Value error, Invalid supplier GSTIN format '27INVALID1234X'. Expected 15-char GSTIN with valid state code."
+      ]
+    }
+  ]
+}

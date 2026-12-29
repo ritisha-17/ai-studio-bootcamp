@@ -1,0 +1,228 @@
+{
+  "invoice_id": "INV-002",
+  "extracted_fields": {
+    "invoice_number": "WPC/2026/014",
+    "invoice_date": "2026-10-05",
+    "supplier_name": "Sahyadri Cloud Systems Pvt. Ltd.",
+    "supplier_gstin": "27AABCS2108C1ZY",
+    "supplier_state": "Maharashtra",
+    "supplier_state_code": "27",
+    "customer_name": "Konkan Logistics Services Ltd.",
+    "customer_gstin": "27AAACK5521D1ZY",
+    "place_of_supply": "Maharashtra",
+    "place_of_supply_code": "27",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Managed Cloud Backup Subscription",
+        "hsn_sac": "998315",
+        "quantity": 2.0,
+        "unit_price": 18500.0,
+        "taxable_value": 37000.0,
+        "gst_rate": 18.0,
+        "cgst": 3330.0,
+        "sgst": 3330.0,
+        "igst": 0.0,
+        "line_total": 43660.0
+      },
+      {
+        "description": "SSL Wildcard Certificate (Annual)",
+        "hsn_sac": "998314",
+        "quantity": 1.0,
+        "unit_price": 9500.0,
+        "taxable_value": 9500.0,
+        "gst_rate": 18.0,
+        "cgst": 855.0,
+        "sgst": 855.0,
+        "igst": 0.0,
+        "line_total": 11210.0
+      }
+    ],
+    "taxable_value": 46500.0,
+    "gst_rate": 18.0,
+    "cgst": 4185.0,
+    "sgst": 4185.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 54870.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "supplier_name": 0.97,
+    "customer_name": 0.97,
+    "supplier_gstin": 0.97,
+    "customer_gstin": 0.97,
+    "place_of_supply": 0.97,
+    "line_items": 0.97,
+    "taxable_value": 0.97,
+    "gst_rate": 0.97,
+    "cgst": 0.97,
+    "sgst": 0.97,
+    "igst": 0.97,
+    "grand_total": 0.97
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-002.pdf",
+    "file_type": "pdf",
+    "extraction_method": "pymupdf_text",
+    "ocr_engine": "pymupdf-text",
+    "fallback_used": false,
+    "pages_processed": 1,
+    "ocr_line_count": 65,
+    "mean_ocr_confidence": 0.97,
+    "processing_time_ms": 6.2,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | Invoice No: WPC/2026/014\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-05\nSUPPLIER DETAILS | BILL TO (CUSTOMER)\nSahyadri Cloud Systems Pvt. Ltd. | Konkan Logistics Services Ltd.\nPlot 22 Hinjewadi Phase 2, Pune, Maharashtra 411057 | 5 Andheri Kurla Road, Mumbai, Maharashtra 400059\nSupplier GSTIN: 27AABCS2108C1ZY | Customer GSTIN: 27AAACK5521D1ZY\nState: Maharashtra (27) | Place of Supply: Maharashtra (27)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nManaged Cloud Backup Subscription | 998315 | 2 | 18500.00 | 37000.00 | 18% | 3330.00 | 3330.00 | 0.00 | 43660.00\nSSL Wildcard Certificate (Annual) | 998314 | 1 | 9500.00 | 9500.00 | 18% | 855.00 | 855.00 | 0.00 | 11210.00\nTerms & Payment Details | Taxable Value: | Rs. 46500.00\nCurrency: INR | GST Rate: | 18%\nPayment Terms: Net 30 Days from Invoice Date\nTax Payable on Reverse Charge: No | CGST: | Rs. 4185.00\nBank: Sample National Bank (Synthetic Demo Account) | SGST: | Rs. 4185.00\nIGST: | Rs. 0.00\nRound Off: | Rs. 0.00\nGrand Total: | Rs. 54870.00\nThis is a computer-generated synthetic invoice for Day 15 Document AI testing. | Doc ID: INV-002",
+  "validation": {
+    "invoice_id": "INV-002",
+    "is_valid": true,
+    "transaction_type": "intra-state",
+    "checks_run": 27,
+    "checks_passed": 27,
+    "errors": [],
+    "warnings": [],
+    "failed_fields": []
+  },
+  "confidence": {
+    "invoice_id": "INV-002",
+    "overall_confidence": 0.9805,
+    "reliability_tier": "high",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 0,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.97,
+      "completeness_score": 1.0,
+      "validation_score": 1.0,
+      "raw_overall_before_cap": 0.9805,
+      "final_overall_confidence": 0.9805
+    }
+  }
+}

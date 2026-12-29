@@ -1,0 +1,228 @@
+{
+  "invoice_id": "INV-008",
+  "extracted_fields": {
+    "invoice_number": "HCT/2026/119",
+    "invoice_date": "2026-10-20",
+    "supplier_name": "Hyderabad CircuitWorks Pvt. Ltd.",
+    "supplier_gstin": "36AABCH3408Q1ZC",
+    "supplier_state": "Telangana",
+    "supplier_state_code": "36",
+    "customer_name": "Adyar Robotics Lab LLP",
+    "customer_gstin": "33AAECA6112R1ZL",
+    "place_of_supply": "Tamil Nadu",
+    "place_of_supply_code": "33",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "IndustrialSensorModuleKit",
+        "hsn_sac": "9031",
+        "quantity": 6.0,
+        "unit_price": 4200.0,
+        "taxable_value": 25200.0,
+        "gst_rate": 18.0,
+        "cgst": 0.0,
+        "sgst": 0.0,
+        "igst": 4536.0,
+        "line_total": 29736.0
+      },
+      {
+        "description": "Shielded EthernetPatchCables(5m)",
+        "hsn_sac": "8544",
+        "quantity": 10.0,
+        "unit_price": 650.0,
+        "taxable_value": 6500.0,
+        "gst_rate": 18.0,
+        "cgst": 0.0,
+        "sgst": 0.0,
+        "igst": 1170.0,
+        "line_total": 7670.0
+      }
+    ],
+    "taxable_value": 31700.0,
+    "gst_rate": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 5706.0,
+    "round_off": 0.0,
+    "grand_total": 37406.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.9888,
+    "invoice_date": 0.9699,
+    "supplier_name": 0.9778,
+    "customer_name": 0.9519,
+    "supplier_gstin": 0.9891,
+    "customer_gstin": 0.967,
+    "place_of_supply": 0.997,
+    "line_items": 0.9962,
+    "taxable_value": 0.9995,
+    "gst_rate": 0.9998,
+    "cgst": 0.9981,
+    "sgst": 0.9986,
+    "igst": 0.9996,
+    "grand_total": 0.9981
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-008.png",
+    "file_type": "image",
+    "extraction_method": "ocr_image (rapidocr-onnxruntime)",
+    "ocr_engine": "rapidocr-onnxruntime",
+    "fallback_used": true,
+    "pages_processed": 1,
+    "ocr_line_count": 64,
+    "mean_ocr_confidence": 0.9899,
+    "processing_time_ms": 12399.7,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | InvoiceNo:HCT/2026/119\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-20\nSUPPLIERDETAILS | BILL TO (CUSTOMER)\nHyderabad CircuitWorks Pvt. Ltd. | Adyar Robotics Lab LLP\nPlot 9 HITEC City, Hyderabad, Telangana 500081 | 18SardarPatelRoad,Chennai,Tamil Nadu 600020\nSupplierGSTIN:36AABCH3408Q1ZC | CustomerGSTIN:33AAECA6112R1ZL\nState: Telangana (36) | Place of Supply: Tamil Nadu (33)\nDescription | HSN | Qty | UnitPrice | Taxable | GST% | CGST | SGST | IGST | Line Total\nIndustrialSensorModuleKit | 9031 | 6 | 4200.00 | 25200.00 | 18% | 0.00 | 0.00 | 4536.00 | 29736.00\nShielded EthernetPatchCables(5m) | 8544 | 10 | 650.00 | 6500.00 | 18% | 0.00 | 0.00 | 1170.00 | 7670.00\nTerms&PaymentDetails | Taxable Value: | Rs.31700.00\nCurrency: INR | GST Rate: | 18%\nPayment Terms:Net 30 Days from Invoice Date\nTaxPayableonReverseCharge:No | CGST: | Rs.0.00\nBank:SampleNational Bank(SyntheticDemoAccount) | SGST: | Rs.0.00\nIGST: | Rs.5706.00\nRound Off: | Rs.0.00\nGrand Total: | Rs.37406.00\nDoc ID: INV-008",
+  "validation": {
+    "invoice_id": "INV-008",
+    "is_valid": true,
+    "transaction_type": "inter-state",
+    "checks_run": 24,
+    "checks_passed": 24,
+    "errors": [],
+    "warnings": [],
+    "failed_fields": []
+  },
+  "confidence": {
+    "invoice_id": "INV-008",
+    "overall_confidence": 0.9936,
+    "reliability_tier": "high",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.9888,
+        "validation_penalty": 0.0,
+        "confidence": 0.9888,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.9699,
+        "validation_penalty": 0.0,
+        "confidence": 0.9699,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.9778,
+        "validation_penalty": 0.0,
+        "confidence": 0.9778,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.9891,
+        "validation_penalty": 0.0,
+        "confidence": 0.9891,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.9519,
+        "validation_penalty": 0.0,
+        "confidence": 0.9519,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.997,
+        "validation_penalty": 0.0,
+        "confidence": 0.997,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.9962,
+        "validation_penalty": 0.0,
+        "confidence": 0.9962,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.9995,
+        "validation_penalty": 0.0,
+        "confidence": 0.9995,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.9998,
+        "validation_penalty": 0.0,
+        "confidence": 0.9998,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.9981,
+        "validation_penalty": 0.0,
+        "confidence": 0.9981,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.9986,
+        "validation_penalty": 0.0,
+        "confidence": 0.9986,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.9996,
+        "validation_penalty": 0.0,
+        "confidence": 0.9996,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.9981,
+        "validation_penalty": 0.0,
+        "confidence": 0.9981,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 0,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.9901,
+      "completeness_score": 1.0,
+      "validation_score": 1.0,
+      "raw_overall_before_cap": 0.9936,
+      "final_overall_confidence": 0.9936
+    }
+  }
+}

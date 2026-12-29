@@ -1,0 +1,243 @@
+{
+  "invoice_id": "INV-012",
+  "extracted_fields": {
+    "invoice_number": "MBS/2026/071",
+    "invoice_date": "2026-10-28",
+    "supplier_name": "Malabar Stationery Mart",
+    "supplier_gstin": null,
+    "supplier_state": "Kerala",
+    "supplier_state_code": "32",
+    "customer_name": "Ernakulam Design Studio LLP",
+    "customer_gstin": "32AABCE5512Y1Z6",
+    "place_of_supply": "Kerala",
+    "place_of_supply_code": "32",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Architectural DraftingPaper Rolls",
+        "hsn_sac": "4802",
+        "quantity": 8.0,
+        "unit_price": 1150.0,
+        "taxable_value": 9200.0,
+        "gst_rate": 12.0,
+        "cgst": 552.0,
+        "sgst": 552.0,
+        "igst": 0.0,
+        "line_total": 10304.0
+      },
+      {
+        "description": "Technical Fineliner Set (8 pcs)",
+        "hsn_sac": "9608",
+        "quantity": 5.0,
+        "unit_price": 740.0,
+        "taxable_value": 3700.0,
+        "gst_rate": 12.0,
+        "cgst": 222.0,
+        "sgst": 222.0,
+        "igst": 0.0,
+        "line_total": 4144.0
+      }
+    ],
+    "taxable_value": 12900.0,
+    "gst_rate": 12.0,
+    "cgst": 774.0,
+    "sgst": 774.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 14448.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.9863,
+    "invoice_date": 0.9901,
+    "supplier_name": 0.967,
+    "customer_name": 0.9685,
+    "customer_gstin": 0.9896,
+    "place_of_supply": 0.982,
+    "line_items": 0.9968,
+    "taxable_value": 0.9996,
+    "gst_rate": 0.9999,
+    "cgst": 0.9997,
+    "sgst": 0.9997,
+    "igst": 0.9987,
+    "grand_total": 0.9986
+  },
+  "schema_valid": false,
+  "schema_errors": [
+    "supplier_gstin: Input should be a valid string"
+  ],
+  "metadata": {
+    "source_file": "INV-012.png",
+    "file_type": "image",
+    "extraction_method": "ocr_image (rapidocr-onnxruntime)",
+    "ocr_engine": "rapidocr-onnxruntime",
+    "fallback_used": true,
+    "pages_processed": 1,
+    "ocr_line_count": 64,
+    "mean_ocr_confidence": 0.9911,
+    "processing_time_ms": 8800.1,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | InvoiceNo:MBS/2026/071\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-28\nSUPPLIERDETAILS | BILL TO (CUSTOMER)\nMalabar Stationery Mart | Ernakulam Design Studio LLP\n3MGRoad,Kochi,Kerala682016 | 50PanampillyNagar,Kochi,Kerala682036\nSupplier GSTIN: | CustomerGSTIN:32AABCE5512Y1Z6\nState: Kerala (32) | Place of Supply: Kerala (32)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nArchitectural DraftingPaper Rolls | 4802 | 8 | 1150.00 | 9200.00 | 12% | 552.00 | 552.00 | 0.00 | 10304.00\nTechnical Fineliner Set (8 pcs) | 9608 | 5 | 740.00 | 3700.00 | 12% | 222.00 | 222.00 | 0.00 | 4144.00\nTerms&PaymentDetails | Taxable Value: | Rs.12900.00\nCurrency: INR | GST Rate: | 12%\nPayment Terms:Net 30DaysfromInvoiceDate\nTaxPayableonReverseCharge:No | CGST: | Rs.774.00\nBank:SampleNational Bank(SyntheticDemoAccount) | SGST: | Rs.774.00\nIGST: | Rs.0.00\nRound Off: | Rs.0.00\nGrand Total: | Rs.14448.00\nDoc ID: INV-012",
+  "validation": {
+    "invoice_id": "INV-012",
+    "is_valid": false,
+    "transaction_type": "intra-state",
+    "checks_run": 25,
+    "checks_passed": 24,
+    "errors": [
+      {
+        "code": "MISSING_REQUIRED_FIELD",
+        "severity": "error",
+        "field": "supplier_gstin",
+        "message": "Required field 'supplier_gstin' is missing or empty.",
+        "expected": null,
+        "actual": null,
+        "difference": null
+      }
+    ],
+    "warnings": [],
+    "failed_fields": [
+      "supplier_gstin"
+    ]
+  },
+  "confidence": {
+    "invoice_id": "INV-012",
+    "overall_confidence": 0.69,
+    "reliability_tier": "low",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.9863,
+        "validation_penalty": 0.0,
+        "confidence": 0.9863,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.9901,
+        "validation_penalty": 0.0,
+        "confidence": 0.9901,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.967,
+        "validation_penalty": 0.0,
+        "confidence": 0.967,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": false,
+        "extraction_confidence": 0.0,
+        "validation_penalty": 1.0,
+        "confidence": 0.0,
+        "status": "low",
+        "notes": "Required field is missing."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.9685,
+        "validation_penalty": 0.0,
+        "confidence": 0.9685,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.982,
+        "validation_penalty": 0.0,
+        "confidence": 0.982,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.9968,
+        "validation_penalty": 0.0,
+        "confidence": 0.9968,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.9996,
+        "validation_penalty": 0.0,
+        "confidence": 0.9996,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.9999,
+        "validation_penalty": 0.0,
+        "confidence": 0.9999,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.9997,
+        "validation_penalty": 0.0,
+        "confidence": 0.9997,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.9997,
+        "validation_penalty": 0.0,
+        "confidence": 0.9997,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.9987,
+        "validation_penalty": 0.0,
+        "confidence": 0.9987,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.9986,
+        "validation_penalty": 0.0,
+        "confidence": 0.9986,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [
+      "supplier_gstin"
+    ],
+    "validation_error_count": 1,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": "missing_required_field_cap_0.69",
+    "scoring_breakdown": {
+      "weighted_field_score": 0.8916,
+      "completeness_score": 0.8889,
+      "validation_score": 0.88,
+      "raw_overall_before_cap": 0.8889,
+      "final_overall_confidence": 0.69
+    }
+  }
+}

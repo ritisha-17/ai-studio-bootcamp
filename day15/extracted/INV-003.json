@@ -1,0 +1,240 @@
+{
+  "invoice_id": "INV-003",
+  "extracted_fields": {
+    "invoice_number": "CMT/2026/108",
+    "invoice_date": "2026-10-08",
+    "supplier_name": "Coromandel Agro Traders LLP",
+    "supplier_gstin": "33AAFCC3319E1Z6",
+    "supplier_state": "Tamil Nadu",
+    "supplier_state_code": "33",
+    "customer_name": "Madurai Campus Catering Co.",
+    "customer_gstin": "33AADCM7741F1ZM",
+    "place_of_supply": "Tamil Nadu",
+    "place_of_supply_code": "33",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Organic Basmati Rice (25 kg Bag)",
+        "hsn_sac": "1006",
+        "quantity": 12.0,
+        "unit_price": 2150.0,
+        "taxable_value": 25800.0,
+        "gst_rate": 5.0,
+        "cgst": 645.0,
+        "sgst": 645.0,
+        "igst": 0.0,
+        "line_total": 27090.0
+      },
+      {
+        "description": "Cold Pressed Groundnut Oil (5L Can)",
+        "hsn_sac": "1508",
+        "quantity": 8.0,
+        "unit_price": 980.0,
+        "taxable_value": 7840.0,
+        "gst_rate": 5.0,
+        "cgst": 196.0,
+        "sgst": 196.0,
+        "igst": 0.0,
+        "line_total": 8232.0
+      },
+      {
+        "description": "Whole Wheat Flour (10 kg Pack)",
+        "hsn_sac": "1101",
+        "quantity": 20.0,
+        "unit_price": 460.0,
+        "taxable_value": 9200.0,
+        "gst_rate": 5.0,
+        "cgst": 230.0,
+        "sgst": 230.0,
+        "igst": 0.0,
+        "line_total": 9660.0
+      }
+    ],
+    "taxable_value": 42840.0,
+    "gst_rate": 5.0,
+    "cgst": 1071.0,
+    "sgst": 1071.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 44982.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "supplier_name": 0.97,
+    "customer_name": 0.97,
+    "supplier_gstin": 0.97,
+    "customer_gstin": 0.97,
+    "place_of_supply": 0.97,
+    "line_items": 0.97,
+    "taxable_value": 0.97,
+    "gst_rate": 0.97,
+    "cgst": 0.97,
+    "sgst": 0.97,
+    "igst": 0.97,
+    "grand_total": 0.97
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-003.pdf",
+    "file_type": "pdf",
+    "extraction_method": "pymupdf_text",
+    "ocr_engine": "pymupdf-text",
+    "fallback_used": false,
+    "pages_processed": 1,
+    "ocr_line_count": 75,
+    "mean_ocr_confidence": 0.97,
+    "processing_time_ms": 5.0,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | Invoice No: CMT/2026/108\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-08\nSUPPLIER DETAILS | BILL TO (CUSTOMER)\nCoromandel Agro Traders LLP | Madurai Campus Catering Co.\n91 Anna Salai, Chennai, Tamil Nadu 600002 | 12 Bypass Road, Madurai, Tamil Nadu 625016\nSupplier GSTIN: 33AAFCC3319E1Z6 | Customer GSTIN: 33AADCM7741F1ZM\nState: Tamil Nadu (33) | Place of Supply: Tamil Nadu (33)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nOrganic Basmati Rice (25 kg Bag) | 1006 | 12 | 2150.00 | 25800.00 | 5% | 645.00 | 645.00 | 0.00 | 27090.00\nCold Pressed Groundnut Oil (5L Can) | 1508 | 8 | 980.00 | 7840.00 | 5% | 196.00 | 196.00 | 0.00 | 8232.00\nWhole Wheat Flour (10 kg Pack) | 1101 | 20 | 460.00 | 9200.00 | 5% | 230.00 | 230.00 | 0.00 | 9660.00\nTerms & Payment Details | Taxable Value: | Rs. 42840.00\nCurrency: INR | GST Rate: | 5%\nPayment Terms: Net 30 Days from Invoice Date\nTax Payable on Reverse Charge: No | CGST: | Rs. 1071.00\nBank: Sample National Bank (Synthetic Demo Account) | SGST: | Rs. 1071.00\nIGST: | Rs. 0.00\nRound Off: | Rs. 0.00\nGrand Total: | Rs. 44982.00\nThis is a computer-generated synthetic invoice for Day 15 Document AI testing. | Doc ID: INV-003",
+  "validation": {
+    "invoice_id": "INV-003",
+    "is_valid": true,
+    "transaction_type": "intra-state",
+    "checks_run": 31,
+    "checks_passed": 31,
+    "errors": [],
+    "warnings": [],
+    "failed_fields": []
+  },
+  "confidence": {
+    "invoice_id": "INV-003",
+    "overall_confidence": 0.9805,
+    "reliability_tier": "high",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 0,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": null,
+    "scoring_breakdown": {
+      "weighted_field_score": 0.97,
+      "completeness_score": 1.0,
+      "validation_score": 1.0,
+      "raw_overall_before_cap": 0.9805,
+      "final_overall_confidence": 0.9805
+    }
+  }
+}

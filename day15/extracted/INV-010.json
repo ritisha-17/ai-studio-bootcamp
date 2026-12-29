@@ -1,0 +1,240 @@
+{
+  "invoice_id": "INV-010",
+  "extracted_fields": {
+    "invoice_number": "AVN/2026/402",
+    "invoice_date": "2026-10-24",
+    "supplier_name": "Avadh Networking Solutions Pvt. Ltd.",
+    "supplier_gstin": "09AABCA2905U1Z8",
+    "supplier_state": "Uttar Pradesh",
+    "supplier_state_code": "09",
+    "customer_name": "Awadh University Admin Office",
+    "customer_gstin": "09AAATA6672V1ZS",
+    "place_of_supply": "Uttar Pradesh",
+    "place_of_supply_code": "09",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Managed 24-Port PoE Switch",
+        "hsn_sac": "8517",
+        "quantity": 2.0,
+        "unit_price": 16500.0,
+        "taxable_value": 33000.0,
+        "gst_rate": 18.0,
+        "cgst": 2970.0,
+        "sgst": 2970.0,
+        "igst": 0.0,
+        "line_total": 38940.0
+      },
+      {
+        "description": "CAT6 Cable Drum (305m)",
+        "hsn_sac": "8544",
+        "quantity": 1.0,
+        "unit_price": 8200.0,
+        "taxable_value": 8200.0,
+        "gst_rate": 18.0,
+        "cgst": 738.0,
+        "sgst": 738.0,
+        "igst": 0.0,
+        "line_total": 9676.0
+      }
+    ],
+    "taxable_value": 41200.0,
+    "gst_rate": 18.0,
+    "cgst": 3708.0,
+    "sgst": 3708.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 49116.0
+  },
+  "field_raw_confidences": {
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "supplier_name": 0.97,
+    "customer_name": 0.97,
+    "supplier_gstin": 0.97,
+    "customer_gstin": 0.97,
+    "place_of_supply": 0.97,
+    "line_items": 0.97,
+    "taxable_value": 0.97,
+    "gst_rate": 0.97,
+    "cgst": 0.97,
+    "sgst": 0.97,
+    "igst": 0.97,
+    "grand_total": 0.97
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "metadata": {
+    "source_file": "INV-010.pdf",
+    "file_type": "pdf",
+    "extraction_method": "pymupdf_text",
+    "ocr_engine": "pymupdf-text",
+    "fallback_used": false,
+    "pages_processed": 1,
+    "ocr_line_count": 65,
+    "mean_ocr_confidence": 0.97,
+    "processing_time_ms": 4.5,
+    "model_name": null,
+    "model_self_confidence": null
+  },
+  "raw_text": "TAX INVOICE | Invoice No: AVN/2026/402\nSynthetic B2B GST Invoice (For Educational Demo Only) | Invoice Date: 2026-10-24\nSUPPLIER DETAILS | BILL TO (CUSTOMER)\nAvadh Networking Solutions Pvt. Ltd. | Awadh University Admin Office\n11 Gomti Nagar, Lucknow, Uttar Pradesh 226010 | 25 Hazratganj, Lucknow, Uttar Pradesh 226001\nSupplier GSTIN: 09AABCA2905U1Z8 | Customer GSTIN: 09AAATA6672V1ZS\nState: Uttar Pradesh (09) | Place of Supply: Uttar Pradesh (09)\nDescription | HSN | Qty | Unit Price | Taxable | GST% | CGST | SGST | IGST | Line Total\nManaged 24-Port PoE Switch | 8517 | 2 | 16500.00 | 33000.00 | 18% | 2970.00 | 2970.00 | 0.00 | 38940.00\nCAT6 Cable Drum (305m) | 8544 | 1 | 8200.00 | 8200.00 | 18% | 738.00 | 738.00 | 0.00 | 9676.00\nTerms & Payment Details | Taxable Value: | Rs. 41200.00\nCurrency: INR | GST Rate: | 18%\nPayment Terms: Net 30 Days from Invoice Date\nTax Payable on Reverse Charge: No | CGST: | Rs. 3708.00\nBank: Sample National Bank (Synthetic Demo Account) | SGST: | Rs. 3708.00\nIGST: | Rs. 0.00\nRound Off: | Rs. 0.00\nGrand Total: | Rs. 49116.00\nThis is a computer-generated synthetic invoice for Day 15 Document AI testing. | Doc ID: INV-010",
+  "validation": {
+    "invoice_id": "INV-010",
+    "is_valid": false,
+    "transaction_type": "intra-state",
+    "checks_run": 27,
+    "checks_passed": 26,
+    "errors": [
+      {
+        "code": "GRAND_TOTAL_MISMATCH",
+        "severity": "error",
+        "field": "grand_total",
+        "message": "Taxable Value + GST + Round-Off vs Grand Total: expected 48616.00, got 49116.00 (diff +500.00).",
+        "expected": 48616.0,
+        "actual": 49116.0,
+        "difference": 500.0
+      }
+    ],
+    "warnings": [],
+    "failed_fields": [
+      "grand_total"
+    ]
+  },
+  "confidence": {
+    "invoice_id": "INV-010",
+    "overall_confidence": 0.72,
+    "reliability_tier": "medium",
+    "field_confidences": [
+      {
+        "field_name": "invoice_number",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "invoice_date",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "supplier_gstin",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "customer_name",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "place_of_supply",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "line_items",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "taxable_value",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "gst_rate",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "cgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "sgst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "igst",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.0,
+        "confidence": 0.97,
+        "status": "high",
+        "notes": "Extracted and passed validation."
+      },
+      {
+        "field_name": "grand_total",
+        "value_present": true,
+        "extraction_confidence": 0.97,
+        "validation_penalty": 0.5,
+        "confidence": 0.485,
+        "status": "low",
+        "notes": "1 validation error(s): GRAND_TOTAL_MISMATCH"
+      }
+    ],
+    "missing_required_fields": [],
+    "validation_error_count": 1,
+    "validation_warning_count": 0,
+    "model_self_confidence": null,
+    "model_self_confidence_gap": null,
+    "cap_reason": "validation_error_cap_0.72",
+    "scoring_breakdown": {
+      "weighted_field_score": 0.9212,
+      "completeness_score": 1.0,
+      "validation_score": 0.883,
+      "raw_overall_before_cap": 0.9254,
+      "final_overall_confidence": 0.72
+    }
+  }
+}

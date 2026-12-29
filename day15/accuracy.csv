@@ -1,0 +1,20 @@
+field,correct,total,accuracy_pct,mismatches
+invoice_number,15,15,100.0,
+invoice_date,15,15,100.0,
+supplier_name,13,15,86.67,"INV-013(pred='Rajputana Hardware DepotPvt.Ltd.', gt='Rajputana Hardware Depot Pvt. Ltd.'); INV-015(pred='Tapi GreenEnergySolutions', gt='Tapi Green Energy Solutions')"
+supplier_gstin,15,15,100.0,
+customer_name,14,15,93.33,"INV-015(pred='WesternSolarCampusTrust', gt='Western Solar Campus Trust')"
+customer_gstin,15,15,100.0,
+place_of_supply,15,15,100.0,
+taxable_value,15,15,100.0,
+gst_rate,15,15,100.0,
+cgst,15,15,100.0,
+sgst,15,15,100.0,
+igst,15,15,100.0,
+grand_total,15,15,100.0,
+line_items_exact,10,15,66.67,INV-008; INV-012; INV-013; INV-014; INV-015
+line_item_description,19,27,70.37,INV-008(0/2); INV-012(1/2); INV-013(0/2); INV-014(0/2); INV-015(0/1)
+quantity,25,27,92.59,INV-013(0/2)
+unit_price,25,27,92.59,INV-013(0/2)
+line_total,27,27,100.0,
+OVERALL_INVOICE_FIELDS,202,210,96.19,
