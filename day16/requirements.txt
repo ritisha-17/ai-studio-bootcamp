@@ -1,0 +1,16 @@
+# Day 16 - Text-to-SQL Agent with Safety Dependencies
+
+# SQL parsing & AST safety validation
+sqlglot>=25.0.0
+
+# Environment variable loading (.env)
+python-dotenv>=1.0.0
+
+# Readable table formatting for query results
+tabulate>=0.9.0
+
+# PostgreSQL driver (binary wheel for easy Windows installation)
+psycopg[binary]>=3.1.0
+
+# Unit & integration testing
+pytest>=8.0.0
