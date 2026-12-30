@@ -1,0 +1,15 @@
+# Dependencies & build output
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+
+# Local secrets
+.env
+.env.local
+frontend/.env.local
+
+# Local SQLite database created at runtime
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
