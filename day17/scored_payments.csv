@@ -1,0 +1,4 @@
+risk_rank,vendor_id,vendor_name,invoice_number,invoice_date,payment_date,amount,status,rule_score,iso_score,iso_anomaly_flag,final_risk_score,risk_level,reason
+1,102,XYZ Stores,INV002,2026-01-05,2026-01-20,7500,Paid,10.0,100.0,0,46.0,Medium,"Round amount (7,500, multiple of 500); High Isolation Forest score (100.0)"
+2,103,ABC Traders,INV003,2026-01-08,2026-01-15,3000,Pending,20.0,50.94,0,32.38,Medium,"Round amount (3,000, multiple of 1,000)"
+3,101,ABC Traders,INV001,2026-01-01,2026-01-10,5000,Paid,25.0,0.0,0,15.0,Low,"Round amount (5,000, multiple of 5,000)"
