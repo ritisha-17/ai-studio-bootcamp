@@ -1,0 +1,14 @@
+# Day 19 - MCP Tool Servers Dependencies
+# Official MCP Python SDK (includes FastMCP / MCPServer, client, and CLI inspector helpers)
+mcp[cli]>=1.2.0
+
+# Input validation & environment variables
+pydantic>=2.9.0
+python-dotenv>=1.0.0
+
+# Optional LLM support for agent_client.py (matches Days 13/14/16; falls back locally without API key)
+openai>=1.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
