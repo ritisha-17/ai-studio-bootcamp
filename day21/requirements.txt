@@ -1,0 +1,13 @@
+# Day 21 - Voice Pipeline Dependencies
+# voice_loop.py uses Python's standard library (urllib, json, wave, time, statistics)
+# for zero-friction HTTP calls and latency timing. The packages below are recommended
+# for .env loading and running the automated test suite.
+
+python-dotenv>=1.0.0
+pytest>=8.0.0
+
+# Optional official SDKs (not required by voice_loop.py's REST client, listed for reference)
+# deepgram-sdk>=3.7.0
+# groq>=0.9.0
+# sarvamai>=0.1.0
+# requests>=2.31.0

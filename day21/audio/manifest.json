@@ -1,0 +1,42 @@
+[
+  {
+    "clip_id": "clip_01_en",
+    "language": "en",
+    "file": "clip_01_en.wav",
+    "expected_text": "What are common symptoms of seasonal allergies and how can I manage them safely at home?",
+    "source": "Synthetic demo WAV generated locally via Windows SAPI (Microsoft Zira Desktop)",
+    "notes": "English general medical info query; clear studio-free synthetic speech."
+  },
+  {
+    "clip_id": "clip_02_en",
+    "language": "en",
+    "file": "clip_02_en.wav",
+    "expected_text": "When should I see a doctor for a persistent fever lasting more than three days?",
+    "source": "Synthetic demo WAV generated locally via Windows SAPI (Microsoft David Desktop)",
+    "notes": "English triage awareness query testing concise MediVoice safety guidance."
+  },
+  {
+    "clip_id": "clip_03_en",
+    "language": "en",
+    "file": "clip_03_en.wav",
+    "expected_text": "How can I stay hydrated and recover faster after mild dehydration?",
+    "source": "Synthetic demo WAV generated locally via Windows SAPI (Microsoft Zira Desktop)",
+    "notes": "English self-care query; checks conversational phrasing for TTS playback."
+  },
+  {
+    "clip_id": "clip_04_ta",
+    "language": "ta",
+    "file": "clip_04_ta.wav",
+    "expected_text": "சாதாரண காய்ச்சலுக்கு வீட்டில் என்ன பாதுகாப்பான முன்னெச்சரிக்கை நடவடிக்கைகளை எடுக்கலாம்?",
+    "source": "Manual Tamil recording required (see audio/README.md)",
+    "notes": "Pure Tamil query (no local Tamil SAPI voice installed on Windows); add a real WAV/MP3 recording."
+  },
+  {
+    "clip_id": "clip_05_ta_en",
+    "language": "ta-en",
+    "file": "clip_05_ta_en.wav",
+    "expected_text": "Doctor, எனக்கு two days ah mild throat pain இருக்கு, home care tips என்ன?",
+    "source": "Manual Tamil-English code-mixed recording required (see audio/README.md)",
+    "notes": "Code-mixed Tanglish query; use Deepgram nova-3 with language=multi to evaluate mixed-script accuracy."
+  }
+]
